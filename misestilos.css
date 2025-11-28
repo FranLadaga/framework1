@@ -1,0 +1,13 @@
+nav, div{
+    background-color: burlywood;
+    background-size: cover;
+}
+body {
+    background-image:url(imagenes/fondo.jpg);
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+}
+body, div ,h3, h1, li a, p ,h4{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
